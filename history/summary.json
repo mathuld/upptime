@@ -11,8 +11,8 @@
     "uptimeMonth": "99.01%",
     "uptimeYear": "99.87%",
     "time": 115,
-    "timeDay": 79,
-    "timeWeek": 72,
+    "timeDay": 89,
+    "timeWeek": 73,
     "timeMonth": 122,
     "timeYear": 113,
     "dailyMinutesDown": {
@@ -44,7 +44,8 @@
     "timeMonth": 0,
     "timeYear": 565,
     "dailyMinutesDown": {
-      "2026-12-09": 1170,
+      "2026-12-10": 517,
+      "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -407,8 +408,7 @@
       "2025-12-14": 1440,
       "2025-12-13": 1440,
       "2025-12-12": 1440,
-      "2025-12-11": 1440,
-      "2025-12-10": 1440
+      "2025-12-11": 1440
     }
   },
   {
@@ -417,18 +417,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "grooming-manager",
     "status": "down",
-    "uptime": "97.89%",
+    "uptime": "97.86%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "89.74%",
+    "uptimeYear": "89.59%",
     "time": 167,
-    "timeDay": 448,
-    "timeWeek": 408,
-    "timeMonth": 412,
+    "timeDay": 528,
+    "timeWeek": 415,
+    "timeMonth": 413,
     "timeYear": 168,
     "dailyMinutesDown": {
-      "2026-12-09": 1171,
+      "2026-12-10": 518,
+      "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
